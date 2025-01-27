@@ -46,3 +46,4 @@ CHAPTER 6: IMPLEMENTATION 6.1 Signup and Login 6.1.1 Requirements 6.2 Developmen
 CHAPTER 7: CONTAINERIZATION 7.1 Why Containerize the Application? 7.2 Docker 7.2.1 Dockerfile 7.2.2 Docker Volumes 7.2.3 Docker Compose
 
 CHAPTER 8: CONCLUSION & FUTURE SCOPE 8.1 Future Scope 8.2 Conclusion
+[Campus-Connect Documentation.pdf](https://github.com/user-attachments/files/18556748/Campus-Connect.Documentation.pdf)
